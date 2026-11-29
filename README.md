@@ -165,7 +165,8 @@ To try one, open the mod's settings (UEVR's menu → **LuaLoader → Script UI**
 - **Ki blast:** push your hand forward, wrist tipped up and palm toward the opponent, to fire a ki blast from it.
 - **Power up:** snap both hands down to your sides and hold them there to charge ki.
 - **Guard:** cross your wrists in front of your face and hold them there to guard. Your arms stay where you hold them, fists closed.
-- **Ki super moves:** strike your character's pose for the move and hold it, like cupping your hands at your hip for a Kamehameha. Thrust your hands forward to fire. Only some characters have these so far: the Gestures menu lists which.
+- **Ki super moves:** strike your character's pose for the move and hold it, like cupping your hands at your hip for a Kamehameha. Thrust your hands forward to fire. Piccolo's are simple shapes instead, like a hand at your forehead for Special Beam Cannon, and **Ki super move start (trial)** in the menu picks how they start. Only some characters have these so far: the Gestures menu lists which, and your character's shapes.
+- **Transform:** cross your forearms across your chest, then sweep both hands down to your sides to go up one form, as a flick of the right stick does (from the top form, back to base). One buzz as it transforms; two short buzzes mean you can't yet, for want of skill stock or another form.
 
 **Not sure how a gesture goes? Do it the way you'd naturally do it.**
 
