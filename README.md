@@ -88,23 +88,14 @@ The buttons are the game's own Xbox controls, mapped onto your controllers.
 
 Open UEVR's menu (both thumbsticks in) and go to **LuaLoader → Script UI**. Everything saves by itself.
 
-**Turning**
+- **Motion controls:** punch, throw ki blasts and fire super moves with your hands, standing up. On to begin with; your buttons keep working either way. See [Gestures](#gestures-new-and-optional) below.
 - **Turning:** **Snap** turns in steps (more comfortable for most people), **Smooth** turns continuously, both with the right stick. **Real** turns your character when you turn yourself, standing or in a swivel chair: your body and the left stick follow where you face, the right stick turns nothing, and the view only turns by itself to put the opponent in front of you when they vanish behind you.
-- **Ultimates, Super moves, Transformations, Rush finishers:** **Off** keeps you in first person. **Game camera** switches to the game's own cinematic camera for those moments, so you can watch your character from outside.
-- **Air warp:** the air warping round you while you fly boosted. **Default** draws it as the game does, but hides it on small characters such as Kid Gohan, where the game draws it too large for the body, and leaves out the dense half sphere round you that Ultra Instinct's and Jiren's Full Power's warps have; **Off** hides it.
-
-**Picture**
-- **Picture quality:** DLSS, for NVIDIA RTX graphics cards only. **Off** is the default. **DLAA** is the sharpest, **Performance** the fastest. Try **Quality** first.
-
-**Arms**
+- **DLSS:** for NVIDIA RTX graphics cards only. **Off** is the default. **DLAA** is the sharpest, **Performance** the fastest. Try **Quality** first.
 - **Measure my arms:** matches your in-game arms to your real ones. Do it once, in the position you play in.
-- **Clear view in rush combos:** hides the arm swipes that block your view during rush combos.
-
-**Gestures**
-- Optional, and all off to begin with. See [Gestures](#gestures-new-and-optional) below.
-
-**Sound**
+- **Dragon Fist view:** Super Saiyan 4 Goku's Dragon Fist. **On its back** rides the golden dragon while it flies; **Off** keeps first person.
 - **Character voice:** on by default. Turn it off and your character stays silent, so you can shout the lines yourself; the opponent still talks. To mute every voice, turn the game's own **Voice Volume** down to 0 (the game's Options → Sound).
+
+Apart from riding the dragon, the view stays first person throughout, ultimates, transformations and rush finishers included.
 
 **Stop the mod:** turns the VR mod off and puts the game back as it was. **Start it again**, then at the top of the menu, turns it back on.
 
@@ -157,15 +148,15 @@ Ask on the [Discussions](../../discussions) page. Say what you were doing and at
 
 ## Gestures (new and optional)
 
-Gestures let you make some moves with your real hands instead of a button. They're new, they're all off to begin with, and your buttons keep working either way, so you can ignore this section and play normally.
+Gestures let you make some moves with your real hands instead of a button. They're new, and your buttons keep working either way, so you can ignore this section and play normally.
 
-To try one, open the mod's settings (UEVR's menu → **LuaLoader → Script UI**), open **Gestures**, and turn it on. Make gestures standing up.
+They're on to begin with: the first of the mod's settings (UEVR's menu → **LuaLoader → Script UI**), **Motion controls**, turns them all off or on. Make gestures standing up.
 
 - **Punch:** punch forward with either hand, fist closed, for a rush attack.
 - **Ki blast:** push your hand forward, wrist tipped up and palm toward the opponent, to fire a ki blast from it.
 - **Power up:** snap both hands down to your sides and hold them there to charge ki.
 - **Guard:** cross your wrists in front of your face and hold them there to guard. Your arms stay where you hold them, fists closed.
-- **Ki super moves:** make your character's shape for the move. Every Kamehameha is both hands cupped at your hip, held to charge where the move charges, and it fires as you thrust forward. A Spirit Bomb is both hands over your head, Special Beam Cannon a hand at your forehead (it fires as you thrust that arm out), a Masenko both hands at your forehead, palms forward, and a Final Flash both arms spread wide to your sides. Other moves have simple shapes of their own, and an Ultimate's shape starts it only in Sparking!. Characters are getting them one at a time, and melee super moves stay on their buttons: the Gestures menu lists your character's shapes while you play it.
+- **Ki super moves:** make your character's shape for the move. Every Kamehameha is both hands cupped at your hip, held to charge where the move charges, and it fires as you thrust forward. A Spirit Bomb is both hands over your head, Special Beam Cannon a hand at your forehead (it fires as you thrust that arm out), a Masenko both hands at your forehead, palms forward, and a Final Flash both arms spread wide to your sides. Other moves have simple shapes of their own, and an Ultimate's shape starts it only in Sparking!. Characters are getting them one at a time, and melee super moves stay on their buttons.
 - **Transform:** cross your forearms in front of your chest or face, then sweep both hands down to your sides to go up one form, as a flick of the right stick does (from the top form, back to base). One buzz as it transforms; two short buzzes mean you can't yet, for want of skill stock or another form.
 
 **Not sure how a gesture goes? Do it the way you'd naturally do it.**
@@ -203,7 +194,7 @@ CONTROLS (TOUCH CONTROLLERS)
 Left stick move. Right B rush attack. Left Y ki blast. Right A step or short dash. Left X Super Perception. Right grip guard. Left grip ascend. Left trigger descend. Right trigger (hold) charge ki, and with another button super moves. Right grip and right B up close: throw. Right stick up: transform (hold it for a ring of forms and point at one, or flick it to climb one form).
 
 THE MOD'S SETTINGS (UEVR MENU, LUALOADER, SCRIPT UI)
-Turning: Snap or Smooth with the right stick, or Real to turn your character by turning yourself. Ultimates, Super moves, Transformations, Rush finishers: Off for first person, or Game camera for the game's cinematic camera. Air warp: Default as the game draws it (hidden on small characters, without Ultra Instinct's and Jiren's Full Power's dense half sphere), or Off to hide it. Picture quality: DLSS for NVIDIA RTX cards only (try Quality). Measure my arms. Clear view in rush combos. Gestures: optional hand motions, all off to begin with, made standing. Sound: Character voice off keeps your character silent so you can say the lines yourself, the opponent still talking; the game's own Voice Volume (Options, Sound) at 0 mutes every voice. Stop the mod: turns the VR mod off; Start it again turns it back on.
+Motion controls: hand motions for moves, made standing, on to begin with. Turning: Snap or Smooth with the right stick, or Real to turn your character by turning yourself. DLSS: for NVIDIA RTX cards only (try Quality). Measure my arms. Dragon Fist view: ride Super Saiyan 4 Goku's dragon on its back, or Off. Character voice: off keeps your character silent so you can say the lines yourself, the opponent still talking; the game's own Voice Volume (Options, Sound) at 0 mutes every voice. Apart from the dragon, the view is first person throughout. Stop the mod: turns the VR mod off; Start it again turns it back on.
 
 FIXES
 Controllers do nothing: the UEVR menu is open; press both sticks in. View off to one side: recenter. Arms the wrong length: Measure my arms. Game starts flat: the headset must be connected before pressing start, and Easy Injector must be on OpenXR naming the right connection. Easy Injector warns the UEVR backend "might not be compatible": the mod is tested on UEVR nightly 01143; it may still work, and plain UEVR nightly 01143 is the fallback (get it from https://github.com/praydog/UEVR-nightly/releases, run UEVRInjector.exe, use Import Config with the mod's zip, answer Yes to the DLL warning, start the game, pick it in the list, choose OpenXR, press Inject). Anything else: ask on https://github.com/pillowforge/SparkingZeroVR/discussions with the newest log from %APPDATA%\UnrealVRMod\SparkingZERO-Win64-Shipping\data\logs.
